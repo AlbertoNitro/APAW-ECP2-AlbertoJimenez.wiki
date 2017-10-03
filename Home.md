@@ -6,7 +6,6 @@
 
 ## METODOS API
 ### Crear un nuevo conductor `POST /drivers` 
-> Se le debe pasar un id y un coche no nulo.
 
 `POST /drivers BODY={id, Car}`
 
