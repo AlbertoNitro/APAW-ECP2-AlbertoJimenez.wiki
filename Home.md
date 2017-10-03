@@ -42,8 +42,8 @@ Parámetros | Respuesta | Respuestas fallidas
 --|--|--
 -- | `OK (200) {[{"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}, {"id"=56,"reference"="FRRQ", "phone"="null", "Car"={"id": "8", "model": "Kia Picanto", "registration": "MDCA"}}, {"id"=24,"reference"="null", "phone"="665129745", "Car"={"id": "11", "model": "Ferrari F11", "registration": "TTRQ"}}]}` | `BAD_REQUEST(400)`<br>`{"error"="RequestInvalidException"}`
 
-### Vota un tema `POST /themes`  
-Ejemplo: `POST /votes  {1:4}`
+### Borrar un coche `DELETE /cars/4`  
+`DELETE /cars/4
 
 Entrada | Respuesta | Respuestas fallidas
 --|--|--
