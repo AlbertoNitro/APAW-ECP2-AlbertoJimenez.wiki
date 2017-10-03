@@ -1,12 +1,12 @@
 ## Entities
 A continuación presentamos la entidad personal:
-![](https://ibb.co/cQse5b)
+![](https://image.ibb.co/e3YxrG/ECP_driver_car.png)
 
 
 Esta aplicación permitirá gestionar Coductores con sus coches.
 
 # API Rest
-![](https://ibb.co/jgLcrG)
+![](https://image.ibb.co/e3YxrG/ECP_driver_car.png)
 
 ## Crear un nuevo tema `POST /themes` 
 > Admite varias veces el mismo tema, pero no llamadas sin tema o con tema vacío
