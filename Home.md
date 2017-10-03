@@ -32,7 +32,7 @@ Parámetros | Respuesta | Respuestas fallidas
 
 Parámetros | Respuesta | Respuestas fallidas
 --|--|--
-`reference: int` Referecnia del conductor | | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="ReferenceInvalidException"}`<br>`{"error"="RequestInvalidException"}`
+`reference: int` Referecnia del conductor | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="ReferenceInvalidException"}`<br>`{"error"="RequestInvalidException"}`
 
 
 ### Obtener lista de los conductores expertos `GET /drivers/experts`  
