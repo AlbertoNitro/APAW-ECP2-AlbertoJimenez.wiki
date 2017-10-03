@@ -4,7 +4,6 @@
 # API Rest
 ![](https://image.ibb.co/b8h1Jw/api_architecture_simulation_analysis.png)
 
-
 ## METODOS API
 ### Crear un nuevo conductor `POST /drivers` 
 > Se le debe pasar un id y un coche no nulo.
@@ -15,8 +14,8 @@
 --|--|--
 `id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400) +{"error"="IdDriverdInvalidException"},  +{"error"="CarNullException"}, +{"error"="IdDriverRepeatedExcepcion"}`
 
-### Lee un tema `GET /themes/{id}`  
-Ejemplo: `GET /themes/2`
+### Conseguir un conductor determinado `GET /drivers/{id}`  
+Ejemplo: `GET /drivers/55`
 
 Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
 --|--|--
