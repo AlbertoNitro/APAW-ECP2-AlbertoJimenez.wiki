@@ -12,7 +12,9 @@
 
  Entrada | Respuesta | Respuestas fallidas
 --|--|--
-`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400) <br>{"error"="DriverIDInvalidException"}`  <br>`{"error"="CarNullException"}`<br>`{"error"="DriverIDRepeatedExcepcion"}`
+`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400)` <br>`{"error"="DriverIDInvalidException"}`  
+<br>`{"error"="CarNullException"}`
+<br>`{"error"="DriverIDRepeatedExcepcion"}`
 
 ### Conseguir un conductor determinado `GET /drivers/{id}`  
 `GET /drivers/55`
