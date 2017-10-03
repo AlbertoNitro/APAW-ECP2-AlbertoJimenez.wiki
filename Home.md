@@ -19,7 +19,7 @@
 
 Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
 --|--|--
--- | `OK (200) {"id"=2,"name"="Informática"}` | `BAD_REQUEST(400)`<br> `{"error"="ThemeIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
+-- | `OK (200) {"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}` | `BAD_REQUEST(400)`<br> `{"error"="IdDriverNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
 
 ### Media de los votos de un tema `GET /themes/{id}/overage`  
 > Si no hay votaciones devuelve NaN
