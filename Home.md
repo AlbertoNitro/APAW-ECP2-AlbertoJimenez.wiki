@@ -11,9 +11,9 @@
 
 `POST /drivers {id, Car}`
 
- Entrada | Respuesta | Respuesta sin tema
+ Entrada | Respuesta | Respuestas fallidas
 --|--|--
-`themeName: String` Nombre del tema | `CREATED (201)` | `BAD_REQUEST(400) {"error"="ThemeFieldInvalidException"}`
+`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400) {"error"="ThemeFieldInvalidException"},BAD_REQUEST(400) {"error"="ThemeFieldInvalidException"}, BAD_REQUEST(400) {"error"="ThemeFieldInvalidException"}`
 
 ### Lee un tema `GET /themes/{id}`  
 Ejemplo: `GET /themes/2`
