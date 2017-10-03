@@ -12,14 +12,14 @@
 
  Entrada | Respuesta | Respuestas fallidas
 --|--|--
-`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400) +{"error"="IdDriverdInvalidException"},  +{"error"="CarNullException"}, +{"error"="IdDriverRepeatedExcepcion"}`
+`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400) +{"error"="DriverIDInvalidException"}`  <br>`+{"error"="CarNullException"}`<br>`+{"error"="DriverIDRepeatedExcepcion"}`
 
 ### Conseguir un conductor determinado `GET /drivers/{id}`  
 `GET /drivers/55`
 
 Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
 --|--|--
--- | `OK (200) {"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}` | `BAD_REQUEST(400)`<br> `{"error"="IdDriverNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
+-- | `OK (200) {"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}` | `BAD_REQUEST(400)`<br> `{"error"="DriverIDNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
 
 ### Media de los votos de un tema `GET /themes/{id}/overage`  
 > Si no hay votaciones devuelve NaN
