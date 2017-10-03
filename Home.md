@@ -6,8 +6,8 @@
 
 
 ## METODOS API
-### Crear un nuevo tema `POST /themes` 
-> Admite varias veces el mismo tema, pero no llamadas sin tema o con tema vacío
+### Crear un nuevo conductor `POST /drivers` 
+> Se le debe pasar un id y un coche no nulo.
 
 `POST /drivers {id, Car}`
 
