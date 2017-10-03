@@ -51,7 +51,7 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 ### Eliminar un conductor`DELETE /cars/4`  
 `DELETE /drivers/34`
 
-Entrada | Respuesta | Respuestas fallidas
+Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
 -- | `OK (200)`|`BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
 
