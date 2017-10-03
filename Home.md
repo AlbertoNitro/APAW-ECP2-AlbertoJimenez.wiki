@@ -12,14 +12,14 @@
 
  Entrada | Respuesta | Respuestas fallidas
 --|--|--
-`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400)`<br>`{"error"="DriverIDInvalidException"}`  <br>`{"error"="CarNullException"}`<br>`{"error"="DriverIDRepeatedExcepcion"}`<br>`{"error"="RequestInvalidException"}`
+`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400)`<br>`{"error"="DriverIDInvalidException"}`  <br>`{"error"="CarNullException"}`<br>`{"error"="DriverIdRepeatedExcepcion"}`<br>`{"error"="RequestInvalidException"}`
 
-### Conseguir un conductor determinado `GET /drivers/{id}`  
+### Obtener un conductor determinado `GET /drivers/{id}`  
 `GET /drivers/55`
 
 Parámetros | Respuesta | Respuestas fallidas
 --|--|--
--- | `OK (200) {"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}` | `BAD_REQUEST(400)`<br> `{"error"="DriverIDNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
+-- | `OK (200) {"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
 
 ### Actualizar telefono de un conductor `PATH/drivers/{id}`  
 `PATH/drivers/2 BODY={phone}` 
@@ -32,15 +32,15 @@ Parámetros | Respuesta | Respuestas fallidas
 
 Parámetros | Respuesta | Respuestas fallidas
 --|--|--
--- | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
+-- | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="ReferenceInvalidException"}`<br>`{"error"="RequestInvalidException"}`
 
 
-### Lista de los votos de un tema `GET /themes/{id}/votes`  
-Ejemplo: `GET /themes/2/votes`
+### Obtener lista de los conductores expertos `GET /drivers/experts`  
+`GET /drivers/experts`
 
 Parámetros | Respuesta | Respuestas fallidas
 --|--|--
--- | `OK (200) {{"id"=2,"name"="Informática"},[3,5,7]}}` | `BAD_REQUEST(400)`<br> `{"error"="ThemeIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
+-- | `OK (200) {[{"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}, {"id"=56,"reference"="FRRQ", "phone"="null", "Car"={"id": "8", "model": "Kia Picanto", "registration": "MDCA"}}, {"id"=24,"reference"="null", "phone"="665129745", "Car"={"id": "11", "model": "Ferrari F11", "registration": "TTRQ"}}]}` | `BAD_REQUEST(400)`<br>`{"error"="RequestInvalidException"}`
 
 ### Vota un tema `POST /themes`  
 Ejemplo: `POST /votes  {1:4}`
