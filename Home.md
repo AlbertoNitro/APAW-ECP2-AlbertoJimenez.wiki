@@ -31,7 +31,7 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
-`reference: int` Referecnia del conductor | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="ReferenceInvalidException"}`<br>`{"error"="RequestInvalidException"}`
+`reference: String` Referecnia del conductor | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="ReferenceInvalidException"}`<br>`{"error"="RequestInvalidException"}`
 
 ### Obtener lista de los conductores expertos `GET /drivers/experts`  
 `GET /drivers/experts`
