@@ -15,7 +15,7 @@
 `id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400) +{"error"="IdDriverdInvalidException"},  +{"error"="CarNullException"}, +{"error"="IdDriverRepeatedExcepcion"}`
 
 ### Conseguir un conductor determinado `GET /drivers/{id}`  
-Ejemplo: `GET /drivers/55`
+`GET /drivers/55`
 
 Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
 --|--|--
