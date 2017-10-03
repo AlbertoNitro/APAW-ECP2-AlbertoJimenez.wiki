@@ -26,13 +26,13 @@ Parámetros | Respuesta | Respuestas fallidas
 
 Parámetros | Respuesta | Respuestas fallidas
 --|--|--
--- | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="PhoneInvalidException"}`<br>`{"error"="RequestInvalidException"}`
+`phone: long` Telefono del conductor | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="PhoneInvalidException"}`<br>`{"error"="RequestInvalidException"}`
 ### Actualizar referencia de un conductor `PATH/drivers/{id}`  
 `PATH/drivers/2 BODY={reference}` 
 
 Parámetros | Respuesta | Respuestas fallidas
 --|--|--
--- | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="ReferenceInvalidException"}`<br>`{"error"="RequestInvalidException"}`
+`reference: int` Referecnia del conductor | | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="ReferenceInvalidException"}`<br>`{"error"="RequestInvalidException"}`
 
 
 ### Obtener lista de los conductores expertos `GET /drivers/experts`  
