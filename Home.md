@@ -1,13 +1,13 @@
-# Introducción
-> Gestión de las votaciones de temas de interés
-
 ## Entities
-A continuación presentamos el diagrama de clases del paquete de entidades:  
-![api-architecture-simulation-theme-entities](https://github.com/miw-upm/APAW-api-themes/blob/develop/docs/api-architecture-simulation-theme-entities.png)
+A continuación presentamos la entidad personal:
+![](https://ibb.co/cQse5b)
 
-Esta aplicación permitirá crear temas de interés por los usuarios y realizar votaciones de los temas existentes.
+
+Esta aplicación permitirá gestionar Coductores con sus coches.
 
 # API Rest
+![](https://ibb.co/jgLcrG)
+
 ## Crear un nuevo tema `POST /themes` 
 > Admite varias veces el mismo tema, pero no llamadas sin tema o con tema vacío
 
