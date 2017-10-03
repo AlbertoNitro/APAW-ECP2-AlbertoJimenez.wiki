@@ -21,8 +21,8 @@ Parámetros | Respuesta | Respuestas fallidas
 --|--|--
 -- | `OK (200) {"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}` | `BAD_REQUEST(400)`<br> `{"error"="DriverIDNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
 
-### Actualizar telefono de un conductor `PATH/drivers/{id}`  BODY={phone}
-`PATH/drivers/2/665129266`
+### Actualizar telefono de un conductor `PATH/drivers/{id}`  
+`PATH/drivers/2/665129266 BODY={phone}` 
 
 Parámetros | Respuesta | Respuestas fallidas
 --|--|--
