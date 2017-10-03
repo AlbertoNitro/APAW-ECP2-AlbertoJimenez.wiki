@@ -9,7 +9,7 @@
 ### Crear un nuevo tema `POST /themes` 
 > Admite varias veces el mismo tema, pero no llamadas sin tema o con tema vacío
 
-Ejemplo: `POST /themes  {Informática}`
+`POST /drivers {id, Car}`
 
  Entrada | Respuesta | Respuesta sin tema
 --|--|--
