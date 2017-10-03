@@ -26,7 +26,7 @@ Parámetros | Respuesta | Respuestas fallidas
 
 Parámetros | Respuesta | Respuestas fallidas
 --|--|--
--- | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`<br>`{"error"="PhoneInvalidException"}`
+-- | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="PhoneInvalidException"}`<br>`{"error"="RequestInvalidException"}`
 
 ### Lista de los votos de un tema `GET /themes/{id}/votes`  
 Ejemplo: `GET /themes/2/votes`
