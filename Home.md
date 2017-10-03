@@ -43,11 +43,11 @@ Parámetros | Respuesta | Respuestas fallidas
 -- | `OK (200) {[{"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}, {"id"=56,"reference"="FRRQ", "phone"="null", "Car"={"id": "8", "model": "Kia Picanto", "registration": "MDCA"}}, {"id"=24,"reference"="null", "phone"="665129745", "Car"={"id": "11", "model": "Ferrari F11", "registration": "TTRQ"}}]}` | `BAD_REQUEST(400)`<br>`{"error"="RequestInvalidException"}`
 
 ### Borrar un coche `DELETE /cars/4`  
-`DELETE /cars/4
+`DELETE /cars/4`
 
 Entrada | Respuesta | Respuestas fallidas
 --|--|--
-`themeId: int` id del tema <br>`vote: int` voto | `CREATED (201)`|`BAD_REQUEST(400)`<br> `{"error"="ThemeIdNotFoundException"}`<br>` {"error"="VoteInvalidException"}`
+-- | `OK (200)`|`BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
 
 ### Lista de los votos `GET /votes`  
 
