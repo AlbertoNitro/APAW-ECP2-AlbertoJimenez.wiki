@@ -37,7 +37,7 @@ Repetir las Fases 1 a Fase 3, hasta que haya un mínimo de seis peticiones difer
 ![](https://image.ibb.co/b8h1Jw/api_architecture_simulation_analysis.png)
 
 ## METODOS API
-### :large_blue_circle: Crear un nuevo conductor `POST /drivers` 
+### * Crear un nuevo conductor `POST /drivers` 
 
 `POST /drivers BODY={id, Car}`
 
