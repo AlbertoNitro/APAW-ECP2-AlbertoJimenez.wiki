@@ -13,7 +13,7 @@
 
  Entrada | Respuesta | Respuestas fallidas
 --|--|--
-`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400) {"error"="IDDriverdInvalidException"}, BAD_REQUEST(400) {"error"="CarNullException"}, BAD_REQUEST(400) {"error"="IDDriverRepeatedExcepcion"}`
+`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400) *{"error"="IDDriverdInvalidException"}, *{"error"="CarNullException"}, *{"error"="IDDriverRepeatedExcepcion"}`
 
 ### Lee un tema `GET /themes/{id}`  
 Ejemplo: `GET /themes/2`
