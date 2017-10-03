@@ -42,15 +42,17 @@ Parámetros | Respuesta | Respuestas fallidas
 --|--|--
 -- | `OK (200) {[{"id"=55,"reference"="null", "phone"="null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}, {"id"=56,"reference"="FRRQ", "phone"="null", "Car"={"id": "8", "model": "Kia Picanto", "registration": "MDCA"}}, {"id"=24,"reference"="null", "phone"="665129745", "Car"={"id": "11", "model": "Ferrari F11", "registration": "TTRQ"}}]}` | `BAD_REQUEST(400)`<br>`{"error"="RequestInvalidException"}`
 
-### Borrar un coche `DELETE /cars/4`  
+### Eliminar un coche `DELETE /cars/4`  
 `DELETE /cars/4`
+
+Entrada | Respuesta | Respuestas fallidas
+--|--|--
+-- | `OK (200)`|`BAD_REQUEST(400)`<br> `{"error"="CarIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
+
+### Eliminar un conductor`DELETE /cars/4`  
+`DELETE /drivers/34`
 
 Entrada | Respuesta | Respuestas fallidas
 --|--|--
 -- | `OK (200)`|`BAD_REQUEST(400)`<br> `{"error"="DriverIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
 
-### Lista de los votos `GET /votes`  
-
-Parámetros| Respuesta 
---|--
--- | `OK (200) [{"themeName"="Informática","voteValue"=3},{"themeName"="Ocio","voteValue"=10}]`
