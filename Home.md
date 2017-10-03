@@ -79,7 +79,7 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
 -- | `OK (200)`|`BAD_REQUEST(400)`<br> `{"error"="CarIdNotFoundException"}`<br>`{"error"="RequestInvalidException"}`
 
-## * Eliminar un conductor`DELETE /cars/4`  
+## * Eliminar un conductor `DELETE /drivers/4`  
 `DELETE /drivers/34`
 
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
