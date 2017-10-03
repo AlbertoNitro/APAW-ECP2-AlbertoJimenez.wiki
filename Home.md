@@ -2,7 +2,7 @@
 ![](https://image.ibb.co/e3YxrG/ECP_driver_car.png)
 
 # API Rest
-![](https://image.ibb.co/e3YxrG/ECP_driver_car.png)
+![](https://image.ibb.co/b8h1Jw/api_architecture_simulation_analysis.png)
 
 ## Crear un nuevo tema `POST /themes` 
 > Admite varias veces el mismo tema, pero no llamadas sin tema o con tema vacío
