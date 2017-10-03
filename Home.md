@@ -1,6 +1,6 @@
 Este proyecto pretende ser un ejemplo de arquitectura de un API-Rest simulado para comprender las capas que intervienen y la organización de los diferentes tipos de test, con integración continua y control de la calidad del código.
 
-**Fases del Ejercicio**
+# Fases del Ejercicio
 **Fase 0: Preparación del proyecto**
 
     Creación del proyecto base. Nombre del proyecto: APAW-ECP2-***, siendo *** el nombre y apellido del alumno
