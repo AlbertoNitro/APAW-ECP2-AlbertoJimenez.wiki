@@ -43,7 +43,7 @@ Repetir las Fases 1 a Fase 3, hasta que haya un mínimo de seis peticiones difer
 
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
-`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400)`<br>`{"error"="DriverIDInvalidException"}`  <br>`{"error"="CarNullException"}`<br>`{"error"="DriverIdRepeatedExcepcion"}`<br>`{"error"="RequestInvalidException"}`
+`id: int` Identificador del conductor | `CREATED (201)` | `BAD_REQUEST(400)`<br>`{"error"="DriverIDInvalidException"}`  <br>`{"error"="CarNullException"}`<br>`{"error"="RequestInvalidException"}``<br>`{"error":"ThemeFieldInvalidException"}`
 
 ## * Obtener un conductor determinado `GET /drivers/{id}`  
 `GET /drivers/55`
