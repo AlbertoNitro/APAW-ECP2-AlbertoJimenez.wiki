@@ -50,7 +50,7 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
--- | `OK (200) {"id":55,"reference":"null", "phone":"null", "Car"={"id": "22", "model": "Ford Focus", "registration": "AJGM"}}` | `BAD_REQUEST(400)`<br> `{"error":"DriverIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
+-- | `OK (200) {"id":55,"reference":"null", "phone":"null", "Car"="null"}` | `BAD_REQUEST(400)`<br> `{"error":"DriverIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
 
 ## * Actualizar telefono de un conductor `PATH/drivers/{id}`  
 `PATH/drivers/2 BODY={phone}` 
