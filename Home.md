@@ -65,7 +65,7 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
 `reference: String` Referecnia del conductor | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error":"DriverIdNotFoundException"}`<br>`{"error":"ReferenceInvalidException"}`<br>`{"error":"RequestInvalidException"}`
 
-## * Crear un nuevo vehiculo `POST /cars` 
+## * Crear un nuevo coche `POST /cars` 
 
 `POST /cars BODY={id}`
 
