@@ -58,12 +58,12 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
 `phone: long` Telefono del conductor | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error":"DriverIdNotFoundException"}`<br>`{"error":"PhoneInvalidException"}`<br>`{"error":"RequestInvalidException"}`
-## * Actualizar referencia de un conductor `PATH/drivers/{id}`  
-`PATH/drivers/2 BODY={reference}` 
+## * Obtener un coche determinado `GET /cars/{id}`  
+`GET /cars/55`
 
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
-`reference: String` Referecnia del conductor | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error":"DriverIdNotFoundException"}`<br>`{"error":"ReferenceInvalidException"}`<br>`{"error":"RequestInvalidException"}`
+-- | `OK (200) {"id":55,"model":"Renault Megane", "registration":"null"}` | `BAD_REQUEST(400)`<br> `{"error":"CarIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
 
 ## * Crear un nuevo coche `POST /cars` 
 
