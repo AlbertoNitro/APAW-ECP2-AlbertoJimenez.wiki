@@ -71,7 +71,7 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
-`id: int` Identificador del vehiculo| `CREATED (201)` | `BAD_REQUEST(400)`<br>`{"error":"CarIdInvalidException"}`  <br>`{"error":"RequestInvalidException"}`
+`id: int` Identificador del vehiculo| `CREATED (201)` | `BAD_REQUEST(400)`<br>`{"error":"CarIdInvalidException"}`  <br>`{"error":"FieldNullOrEmptyException"}`<br>`{"error":"RequestInvalidException"}`
 
 
 ## * Eliminar un conductor `DELETE /drivers/4`  
