@@ -67,7 +67,7 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 
 ## * Crear un nuevo coche `POST /cars` 
 
-`POST /cars BODY={id}`
+`POST /cars BODY={id, model, registration}`
 
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
