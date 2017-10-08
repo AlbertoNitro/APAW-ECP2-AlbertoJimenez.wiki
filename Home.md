@@ -57,7 +57,7 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
-`phone: long` Telefono del conductor | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error":"DriverIdNotFoundException"}`<br>`{"error":"PhoneInvalidException"}`<br>`{"error":"RequestInvalidException"}`
+`phone: long` Telefono del conductor | `OK (200)` | `BAD_REQUEST(400)`<br> `{"error":"DriverIdNotFoundException"}`<br>`{"error":"DriverIdInvalidException"}`<br>`{"error":"DriverPhoneInvalidException"}`<br>`{"error":"RequestInvalidException"}`
 ## * Obtener un coche determinado `GET /cars/{id}`  
 `GET /cars/55`
 
