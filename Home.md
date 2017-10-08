@@ -63,7 +63,7 @@ Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 
 Parámetros | Respuesta correcta :white_check_mark: | Respuestas fallidas  :x:
 --|--|--
--- | `OK (200) {"id":55,"model":"Renault Megane", "registration":"null"}` | `BAD_REQUEST(400)`<br> `{"error":"CarIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
+-- | `OK (200) {"id":55,"model":"Renault Megane", "registration":"1184CPL"}` | `BAD_REQUEST(400)`<br> `{"error":"CarIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
 
 ## * Crear un nuevo coche `POST /cars` 
 
